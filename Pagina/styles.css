@@ -1,0 +1,201 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* === ENCABEZADO === */
+header {
+    background: linear-gradient(90deg, #b10404, #d4a017);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+
+/* Contenedor logo + texto */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Imagen del logo */
+.logo {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+/* Texto “Inka Quiz” */
+header h1 {
+    font-size: 4rem;
+    color: #ffcf6b;
+    font-weight: 800;
+    text-shadow:
+        -1px -1px 0 #5a0000,
+         1px -1px 0 #5a0000,
+        -1px  1px 0 #5a0000,
+         1px  1px 0 #5a0000;
+    margin: 0;
+}
+
+/* Navegación */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* 🌄 Fondo general de la parte media */
+.medio {
+  background-image: url('macchu picchu.PNG'); /* ← asegúrate de que el nombre sea igual */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* efecto parallax */
+  position: relative;
+}
+
+/* Oscurece ligeramente el fondo para que se lea mejor el texto */
+.medio::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+/* Asegura que el contenido esté por encima del fondo */
+.medio > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.6);
+    display: inline-block;
+    padding: 30px;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.btn-jugar {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background-color: #ffcc00;
+    color: #333;
+    font-weight: 600;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-jugar:hover {
+    background-color: #ffdb4d;
+}
+
+/* Sección acerca */
+.about {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.85);
+    margin: 40px auto;
+    border-radius: 10px;
+    max-width: 900px;
+}
+
+/* Sección contacto */
+.contact {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.85);
+    margin: 40px auto;
+    border-radius: 10px;
+    max-width: 900px;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: #333;
+    margin: 0 10px;
+    font-size: 32px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.social-icons a:hover {
+    color: #d4a017; 
+    transform: scale(1.2);
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+/* Elimina todo espacio entre la sección media y el footer */
+.medio {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.contact {
+  margin-bottom: 0; /* elimina el espacio bajo 'Contáctanos' */
+}
+
+footer {
+  margin-top: 0;
+}
+.contact {
+  margin-bottom: 50px; /* espacio entre "Contáctanos" y el footer */
+  background-color: rgba(255, 255, 255, 0.85); /* mantiene legible el texto */
+  padding: 40px 20px;
+  border-radius: 10px;
+}
+
+/* Mantiene el fondo detrás sin corte */
+.medio {
+  background-image: url('macchu picchu.PNG');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* efecto de fondo continuo */
+  padding-bottom: 50px; /* espacio visual antes del footer */
+}
+
+/* Footer sin margen superior */
+footer {
+  margin-top: 0;
+}
